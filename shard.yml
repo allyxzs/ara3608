@@ -1,0 +1,10 @@
+name: ara3608
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Topographic Maps Elevation & Effort Estimator — estimates effort for topo sheets with a Naismith-style model: time, climb per km, effort score and energy (ARA 3608, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3608:
+    main: src/main.cr
